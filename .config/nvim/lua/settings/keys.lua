@@ -52,10 +52,6 @@ bind(normal, 'gd', ':lua vim.lsp.buf.definition()<CR>', noremap)
 bind(normal, 'gr', ':lua vim.lsp.buf.rename()<CR>', noremap)
 bind(normal, 'gh', ':lua vim.lsp.buf.hover()<CR>', noremap)
 
--- Copilot
-bind(normal, leader .. 'co', ':Copilot enable<CR>', noremap)
-bind(normal, leader .. 'cc', ':Copilot disable<CR>', noremap)
-
 -- Formatting
 function setupLedgerMapping()
     if vim.bo.filetype == 'ledger' then

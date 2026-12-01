@@ -50,7 +50,6 @@ require('lazy').setup({
   'easymotion/vim-easymotion',
   'nvim-telescope/telescope.nvim',
   'lervag/vimtex',
-  'github/copilot.vim',
   'mattn/emmet-vim',
   'ledger/vim-ledger',
   {'kaarmu/typst.vim', ft = 'typst', lazy = false},
